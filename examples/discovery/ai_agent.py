@@ -11,6 +11,7 @@ This agent demonstrates:
 import asyncio
 import json
 import logging
+import pathlib
 import sys
 from typing import Any, TypedDict
 
@@ -262,10 +263,13 @@ class ProgressiveDiscoveryAgent:
 
         # Connect to the discovery server via stdio
         logger.info("\n[AGENT] Connecting to MCP server...")
+        # Get the directory where this script is located
+        script_dir = str(pathlib.Path(__file__).parent.resolve())
+
         server_params = StdioServerParameters(
             command="uv",
             args=["run", "progressive_discovery_server.py"],
-            cwd="examples/discovery",
+            cwd=script_dir,
         )
 
         try:

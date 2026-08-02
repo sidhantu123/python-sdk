@@ -1,8 +1,8 @@
 # Example: Progressive Tool Discovery Server
 
-This is a working example of an MCP server that uses **progressive tool discovery** to organize tools into semantic groups and lazy-load them on demand.
+This is a working example of an MCP server that uses **progressive tool discovery** to organize tools/resources/prompts into semantic groups and lazy-load them on demand.
 
-All tool groups are defined directly in Python code with **no schema.json files needed**. This is the recommended approach for building production MCP servers with progressive disclosure.
+All tool groups are defined directly in Python code. This is the recommended approach for building production MCP servers with progressive disclosure.
 
 ## What This Demonstrates
 
